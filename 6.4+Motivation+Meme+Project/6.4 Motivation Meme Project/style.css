@@ -1,0 +1,21 @@
+*{
+    background-color: black;
+    color:white ;
+    text-align: center;
+}
+h1{
+    text-transform: uppercase;
+    font-weight: 3rem;
+}
+#img{
+    border: 5px solid white;
+    width: 100%;
+}
+.Poster{
+      font-family: "Libre Baskerville", serif;
+      width: 50%;
+      margin-left: 25%; 
+      margin-top: 100px;
+      text-align: center;
+
+}
